@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ananda Teertha H G</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: Georgia, serif;
+      color: #1a1a1a;
+      background: #fafaf8;
+      line-height: 1.7;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* NAV */
+    nav {
+      padding: 28px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 1px solid #e8e8e4;
+    }
+
+    nav .logo {
+      font-size: 1rem;
+      letter-spacing: 0.04em;
+      font-style: italic;
+      color: #555;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 36px;
+    }
+
+    nav ul li a {
+      font-family: 'Courier New', monospace;
+      font-size: 0.8rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #666;
+    }
+
+    nav ul li a:hover { color: #1a1a1a; }
+
+    /* HERO */
+    #home {
+      padding: 100px 60px 80px;
+      max-width: 760px;
+    }
+
+    #home h1 {
+      font-size: 3rem;
+      font-weight: normal;
+      line-height: 1.2;
+      margin-bottom: 20px;
+    }
+
+    #home h1 span { color: #888; }
+
+    #home p {
+      font-size: 1.05rem;
+      color: #555;
+      max-width: 480px;
+    }
+
+    /* DIVIDER */
+    hr {
+      border: none;
+      border-top: 1px solid #e8e8e4;
+      margin: 0 60px;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 70px 60px;
+      max-width: 860px;
+    }
+
+    section h2 {
+      font-family: 'Courier New', monospace;
+      font-size: 0.75rem;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: #aaa;
+      margin-bottom: 32px;
+    }
+
+    /* ABOUT */
+    #about p {
+      font-size: 1.05rem;
+      color: #444;
+      max-width: 560px;
+      margin-bottom: 12px;
+    }
+
+    /* SKILLS */
+    #skills .skill-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    #skills .skill-list span {
+      font-family: 'Courier New', monospace;
+      font-size: 0.82rem;
+      padding: 6px 14px;
+      border: 1px solid #ddd;
+      color: #444;
+    }
+
+    /* PROJECTS */
+    #projects .project {
+      padding: 28px 0;
+      border-bottom: 1px solid #eee;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+    }
+
+    #projects .project:first-of-type { border-top: 1px solid #eee; }
+
+    #projects .project h3 {
+      font-size: 1rem;
+      font-weight: normal;
+      margin-bottom: 6px;
+    }
+
+    #projects .project p {
+      font-size: 0.9rem;
+      color: #777;
+      max-width: 420px;
+    }
+
+    #projects .project .tag {
+      font-family: 'Courier New', monospace;
+      font-size: 0.72rem;
+      color: #aaa;
+      white-space: nowrap;
+      margin-top: 4px;
+    }
+
+    /* CONTACT */
+    #contact p {
+      font-size: 1.05rem;
+      color: #555;
+      margin-bottom: 24px;
+      max-width: 460px;
+    }
+
+    #contact .links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    #contact .links a {
+      font-family: 'Courier New', monospace;
+      font-size: 0.85rem;
+      color: #555;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    #contact .links a:hover { color: #1a1a1a; }
+
+    #contact .links a::before {
+      content: '→';
+      font-size: 0.8rem;
+    }
+
+    /* FOOTER */
+    footer {
+      padding: 32px 60px;
+      border-top: 1px solid #e8e8e4;
+      font-family: 'Courier New', monospace;
+      font-size: 0.75rem;
+      color: #bbb;
+    }
+
+    @media (max-width: 600px) {
+      nav { padding: 20px 24px; flex-direction: column; gap: 16px; }
+      #home, section, hr, footer { padding-left: 24px; padding-right: 24px; }
+      #home h1 { font-size: 2rem; }
+      #projects .project { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">Ananda Teertha H G</div>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <div id="home">
+    <h1>Hello, I'm<br><span>Ananda Teertha.</span></h1>
+    <p>A developer who loves building things that are simple, useful, and well-made.</p>
+  </div>
+
+  <hr />
+
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I'm Ananda Teertha H G, and I'm currenty studying 4th semester in Electrical and Electronics Engineering in UVCE.</p>
+  </section>
+
+  <hr />
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skill-list">
+      <span>HTML</span>
+      <span>MATLAB</span>
+      <span>C/C++</span>
+      <span>Git</span>
+      <span>Problem Solving</span>
+      <span>Communication</span>
+    </div>
+  </section>
+
+  <hr />
+
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+      <div>
+        <h3>API Keys</h3>
+        <p>I built a simple weather app that shows the weather of a location using API keys.</p>
+        <div class="tag">HTML · CSS · JavaScript</div>
+      </div>
+    </div>
+
+    <div class="project">
+      <div>
+        <h3>LED control using ESP32</h3>
+        <p>I controlled LEDs using an ESP32 microcontroller.</p>
+        <div class="tag">C/C++ · Arduino</div>
+      </div>
+    </div>
+
+    <div class="project">
+      <div>
+        <h3>Simulation of Power Electronics circuits using MATLAB</h3>
+        <p>I created simulations of power electronics circuits using MATLAB and Simulink.</p>
+        <div class="tag">MATLAB · Simulink</div>
+      </div>
+    </div>
+
+  </section>
+
+  <hr />
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>I'm always open to a good conversation. Feel free to reach out.</p>
+    <div class="links">
+      <a href="mailto:anandateerthahg08@gmail.com">anandateerthahg08@gmail.com</a>
+      <a href="https://github.com/just-a-newbie-dev" target="_blank">GitHub</a>
+      <a href="https://linkedin.com/in/ananda-teertha-h-g-01639b305" target="_blank">LinkedIn</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Ananda Teertha H G
+  </footer>
+
+</body>
+</html>
